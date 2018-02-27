@@ -1,0 +1,3 @@
+- Fix jumpf instruction so that it doesn't write to a register while referencing that register
+- Add functionality to ignore most instructions when not enabled
+- Test every instruction
